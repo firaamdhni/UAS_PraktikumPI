@@ -1,0 +1,1605 @@
+{
+  "kamus_sinonim": [
+    {
+      "kategori": "tas",
+      "A": "ransel",
+      "B": "backpack"
+    },
+    {
+      "kategori": "tas",
+      "A": "selempang",
+      "B": "slempang"
+    },
+    {
+      "kategori": "tas",
+      "A": "resleting",
+      "B": "ritsleting"
+    },
+    {
+      "kategori": "jacket wanita",
+      "A": "jaket",
+      "B": "jacket"
+    },
+    {
+      "kategori": "sweater wanita korean style",
+      "A": "sweater",
+      "B": "hoodie"
+    },
+    {
+      "kategori": "sepatu wanita",
+      "A": "sepatu",
+      "B": "sneakers"
+    },
+    {
+      "kategori": "sepatu wanita",
+      "A": "nyaman",
+      "B": "empuk"
+    },
+    {
+      "kategori": "kemeja wanita",
+      "A": "kemeja",
+      "B": "baju"
+    },
+    {
+      "kategori": "topi",
+      "A": "topi",
+      "B": "cap"
+    },
+    {
+      "kategori": "rok",
+      "A": "rok",
+      "B": "skirt"
+    },
+    {
+      "kategori": "pelembab wajah",
+      "A": "pelembab",
+      "B": "moisturizer"
+    },
+    {
+      "kategori": "pelembab wajah",
+      "A": "lembap",
+      "B": "hydrating"
+    },
+    {
+      "kategori": "serum wajah",
+      "A": "cerah",
+      "B": "glowing"
+    },
+    {
+      "kategori": "serum wajah",
+      "A": "cerah",
+      "B": "brightening"
+    },
+    {
+      "kategori": "skincare",
+      "A": "jerawat",
+      "B": "acne"
+    },
+    {
+      "kategori": "skincare",
+      "A": "flek",
+      "B": "noda"
+    },
+    {
+      "kategori": "pembersih wajah",
+      "A": "bersih",
+      "B": "cleanser"
+    },
+    {
+      "kategori": "pembersih wajah",
+      "A": "busa",
+      "B": "foam"
+    },
+    {
+      "kategori": "umum",
+      "A": "wajah",
+      "B": "muka"
+    },
+    {
+      "kategori": "umum",
+      "A": "wanita",
+      "B": "cewek"
+    },
+    {
+      "kategori": "umum",
+      "A": "pria",
+      "B": "cowok"
+    },
+    {
+      "kategori": "umum",
+      "A": "bahan",
+      "B": "kain"
+    },
+    {
+      "kategori": "umum",
+      "A": "murah",
+      "B": "ekonomis"
+    }
+  ],
+  "bobot_sinonim": 0.5,
+  "query_expansion": [
+    {
+      "query": "jaket wanita yang tebal",
+      "term_sebelum": [
+        "jaket",
+        "wanita",
+        "tebal"
+      ],
+      "term_sesudah": {
+        "jaket": 1.0,
+        "wanita": 1.0,
+        "tebal": 1.0,
+        "jacket": 0.5,
+        "cewek": 0.5
+      },
+      "dok_cocok": [
+        252,
+        252
+      ],
+      "top10_sebelum": [
+        {
+          "rank": 1,
+          "id": "lzd_jacket_030",
+          "skor": 8.1047,
+          "judul": "TERMURAH JAKET JEANS JUMBO WANITA/BAHAN TEBAL MELAR/REAL PICT /HARGA TERJANGKAU/BISA BAYAR DITEMPAT",
+          "url": "https://www.lazada.co.id/products/pdp-i5853378105.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_jacket_047",
+          "skor": 7.9686,
+          "judul": "JAKET JEANS JUMBO TERBARU WANITA 2023/FASHION BOMBER KEKINIIAN /BAHAN SOFJEANS HALUS TEBAL /BISA BAYAR DI TEMPAT",
+          "url": "https://www.lazada.co.id/products/pdp-i5726926536.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_jacket_032",
+          "skor": 7.9001,
+          "judul": "Jaket Jeans Wanita Hodie Resleting Lengan Panjang",
+          "url": "https://www.lazada.co.id/products/pdp-i8707520133.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_jacket_040",
+          "skor": 7.6644,
+          "judul": "VINSMOKE jaket crop wanita/varsity crop baseball wanita full bordir premium size M L XL XXL",
+          "url": "https://www.lazada.co.id/products/pdp-i8261070769.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_jacket_037",
+          "skor": 7.6578,
+          "judul": "Jaket Sailor Parasut Sablon Jepang Terbaru / Jaket Remaja Wanita Parasut / Jaket Parasut Wanita / Jaket Sailor Resleting Wanita Tebal / Jaket Cewek Terbaru Sailor / Jaket Parka Cewek / Jaket anti air wanita / Jaket Cewek Blesher",
+          "url": "https://www.lazada.co.id/products/pdp-i6809702155.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_jacket_028",
+          "skor": 7.4539,
+          "judul": "Jacket Parka Wanita Big Size Jumbo Ukuran M - L - XL - XXL - XXXL - XXXXL",
+          "url": "https://www.lazada.co.id/products/pdp-i6109690362.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_jacket_045",
+          "skor": 7.3737,
+          "judul": "BARKID | JAKET SEMI PARKA WANITA KATUN TERBARU - JAKET SEMI KOREA KATUN",
+          "url": "https://www.lazada.co.id/products/pdp-i8220410662.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_jacket_031",
+          "skor": 7.0404,
+          "judul": "Jaket Bomber pria wanita anti air M L XL XXL",
+          "url": "https://www.lazada.co.id/products/pdp-i5795238376.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_jacket_042",
+          "skor": 6.5397,
+          "judul": "Jaket Winter Wanita /Musim Dingin /Tebal Lembut",
+          "url": "https://www.lazada.co.id/products/pdp-i7246688302.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_jacket_036",
+          "skor": 6.0685,
+          "judul": "jaket wanita cantik bahan katun",
+          "url": "https://www.lazada.co.id/products/pdp-i6041826343.html"
+        }
+      ],
+      "top10_sesudah": [
+        {
+          "rank": 1,
+          "id": "lzd_jacket_037",
+          "skor": 10.8657,
+          "judul": "Jaket Sailor Parasut Sablon Jepang Terbaru / Jaket Remaja Wanita Parasut / Jaket Parasut Wanita / Jaket Sailor Resleting Wanita Tebal / Jaket Cewek Terbaru Sailor / Jaket Parka Cewek / Jaket anti air wanita / Jaket Cewek Blesher",
+          "url": "https://www.lazada.co.id/products/pdp-i6809702155.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_jacket_030",
+          "skor": 9.3372,
+          "judul": "TERMURAH JAKET JEANS JUMBO WANITA/BAHAN TEBAL MELAR/REAL PICT /HARGA TERJANGKAU/BISA BAYAR DITEMPAT",
+          "url": "https://www.lazada.co.id/products/pdp-i5853378105.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_jacket_028",
+          "skor": 9.2351,
+          "judul": "Jacket Parka Wanita Big Size Jumbo Ukuran M - L - XL - XXL - XXXL - XXXXL",
+          "url": "https://www.lazada.co.id/products/pdp-i6109690362.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_jacket_032",
+          "skor": 9.183,
+          "judul": "Jaket Jeans Wanita Hodie Resleting Lengan Panjang",
+          "url": "https://www.lazada.co.id/products/pdp-i8707520133.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_jacket_047",
+          "skor": 9.0521,
+          "judul": "JAKET JEANS JUMBO TERBARU WANITA 2023/FASHION BOMBER KEKINIIAN /BAHAN SOFJEANS HALUS TEBAL /BISA BAYAR DI TEMPAT",
+          "url": "https://www.lazada.co.id/products/pdp-i5726926536.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_jacket_040",
+          "skor": 8.7867,
+          "judul": "VINSMOKE jaket crop wanita/varsity crop baseball wanita full bordir premium size M L XL XXL",
+          "url": "https://www.lazada.co.id/products/pdp-i8261070769.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_jacket_015",
+          "skor": 8.6927,
+          "judul": "jaket parka cewe mustrad\\jaket keren\\jaket canvas\\jaket cewek",
+          "url": "https://www.lazada.co.id/products/pdp-i6119270489.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_jacket_045",
+          "skor": 8.6184,
+          "judul": "BARKID | JAKET SEMI PARKA WANITA KATUN TERBARU - JAKET SEMI KOREA KATUN",
+          "url": "https://www.lazada.co.id/products/pdp-i8220410662.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_jacket_031",
+          "skor": 8.3103,
+          "judul": "Jaket Bomber pria wanita anti air M L XL XXL",
+          "url": "https://www.lazada.co.id/products/pdp-i5795238376.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_jacket_007",
+          "skor": 7.7148,
+          "judul": "Jaket Cewek Kekinian Korean Style Terbaru Jumbo Oversize Navy",
+          "url": "https://www.lazada.co.id/products/pdp-i8265398243.html"
+        }
+      ]
+    },
+    {
+      "query": "sepatu empuk dipakai",
+      "term_sebelum": [
+        "sepatu",
+        "empuk",
+        "pakai"
+      ],
+      "term_sesudah": {
+        "sepatu": 1.0,
+        "empuk": 1.0,
+        "pakai": 1.0,
+        "sneakers": 0.5,
+        "nyaman": 0.5
+      },
+      "dok_cocok": [
+        161,
+        215
+      ],
+      "top10_sebelum": [
+        {
+          "rank": 1,
+          "id": "lzd_sepatu_015",
+          "skor": 10.1822,
+          "judul": "Sepatu sneakers wanita kekinian sepatu putih wanita sepatu korean style wanita sepatu wanita terbaru",
+          "url": "https://www.lazada.co.id/products/pdp-i8372574514.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_sepatu_039",
+          "skor": 8.6602,
+          "judul": "Sepatu Wanita Sepatu Sneakers Wanita Tebal EVA Korean Perempuan Kekinian Antislip Ringan Olahraga Hitam",
+          "url": "https://www.lazada.co.id/products/pdp-i8407068123.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_sepatu_013",
+          "skor": 8.0872,
+          "judul": "Sepatu DNY Sneakers Wanita Korean Style Kekinian Sepatu Cewek Import Terbaru Women Shoes Trendy 0502",
+          "url": "https://www.lazada.co.id/products/pdp-i8641454906.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_sepatu_001",
+          "skor": 7.5275,
+          "judul": "[TEBUS MURAH] Sepatu Sneakers Wanita Fashion Platform Tinggi Kasual S15 Terlaris",
+          "url": "https://www.lazada.co.id/products/pdp-i7360262203.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_sepatu_047",
+          "skor": 6.3254,
+          "judul": "NW074 Sepatu Wanita Korea Trendy dan Casual Sneakers Sport Wanita",
+          "url": "https://www.lazada.co.id/products/pdp-i8647588150.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_sepatu_049",
+          "skor": 5.9734,
+          "judul": "FREE BOX Size (37 - 40) Jeno Sepatu Wanita Sneakers HILYA1010 Kasual Fashion Korea Sport Shoes 9243",
+          "url": "https://www.lazada.co.id/products/pdp-i8312402446.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_sepatu_020",
+          "skor": 5.8327,
+          "judul": "Sepatu sneakers wanita sepatu casual wanita sepatu putih wanita sepatu sport kekinian wanita terbaru",
+          "url": "https://www.lazada.co.id/products/pdp-i8777230169.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_sepatu_033",
+          "skor": 5.7375,
+          "judul": "COD Sepatu Wanita Sneakers Wanita Import Premium Quality",
+          "url": "https://www.lazada.co.id/products/pdp-i8298328178.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_sepatu_024",
+          "skor": 5.7075,
+          "judul": "Sepatu DNY Sepatu Tali Kasual Import Sneakers Cewek Kekinian ala Korea Terbaru Sepatu Simple Wanita SP-335",
+          "url": "https://www.lazada.co.id/products/pdp-i8164128275.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_sepatu_035",
+          "skor": 5.7059,
+          "judul": "sepatu wanita/sepatu sneaker wanita/sepatu wanita korean style/sepatu putih cewe/sepatu wanita dewasa",
+          "url": "https://www.lazada.co.id/products/pdp-i8276338318.html"
+        }
+      ],
+      "top10_sesudah": [
+        {
+          "rank": 1,
+          "id": "lzd_sepatu_015",
+          "skor": 11.2469,
+          "judul": "Sepatu sneakers wanita kekinian sepatu putih wanita sepatu korean style wanita sepatu wanita terbaru",
+          "url": "https://www.lazada.co.id/products/pdp-i8372574514.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_sepatu_039",
+          "skor": 10.605,
+          "judul": "Sepatu Wanita Sepatu Sneakers Wanita Tebal EVA Korean Perempuan Kekinian Antislip Ringan Olahraga Hitam",
+          "url": "https://www.lazada.co.id/products/pdp-i8407068123.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_sepatu_013",
+          "skor": 9.6763,
+          "judul": "Sepatu DNY Sneakers Wanita Korean Style Kekinian Sepatu Cewek Import Terbaru Women Shoes Trendy 0502",
+          "url": "https://www.lazada.co.id/products/pdp-i8641454906.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_sepatu_001",
+          "skor": 9.6331,
+          "judul": "[TEBUS MURAH] Sepatu Sneakers Wanita Fashion Platform Tinggi Kasual S15 Terlaris",
+          "url": "https://www.lazada.co.id/products/pdp-i7360262203.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_sepatu_047",
+          "skor": 8.4971,
+          "judul": "NW074 Sepatu Wanita Korea Trendy dan Casual Sneakers Sport Wanita",
+          "url": "https://www.lazada.co.id/products/pdp-i8647588150.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_sepatu_049",
+          "skor": 8.2014,
+          "judul": "FREE BOX Size (37 - 40) Jeno Sepatu Wanita Sneakers HILYA1010 Kasual Fashion Korea Sport Shoes 9243",
+          "url": "https://www.lazada.co.id/products/pdp-i8312402446.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_sepatu_020",
+          "skor": 7.7478,
+          "judul": "Sepatu sneakers wanita sepatu casual wanita sepatu putih wanita sepatu sport kekinian wanita terbaru",
+          "url": "https://www.lazada.co.id/products/pdp-i8777230169.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_sepatu_024",
+          "skor": 7.4675,
+          "judul": "Sepatu DNY Sepatu Tali Kasual Import Sneakers Cewek Kekinian ala Korea Terbaru Sepatu Simple Wanita SP-335",
+          "url": "https://www.lazada.co.id/products/pdp-i8164128275.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_sepatu_048",
+          "skor": 7.4529,
+          "judul": "Sepatu sneakers slip on wanita terbaru/sepatu wanita corea flat/sepatu kekinian/sepatu keren/sepatu muran cod /sepatu cewe keren",
+          "url": "https://www.lazada.co.id/products/pdp-i8168124925.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_sepatu_033",
+          "skor": 7.2037,
+          "judul": "COD Sepatu Wanita Sneakers Wanita Import Premium Quality",
+          "url": "https://www.lazada.co.id/products/pdp-i8298328178.html"
+        }
+      ]
+    },
+    {
+      "query": "pelembab untuk kulit kering",
+      "term_sebelum": [
+        "pelembab",
+        "kulit",
+        "kering"
+      ],
+      "term_sesudah": {
+        "pelembab": 1.0,
+        "kulit": 1.0,
+        "kering": 1.0,
+        "moisturizer": 0.5
+      },
+      "dok_cocok": [
+        156,
+        159
+      ],
+      "top10_sebelum": [
+        {
+          "rank": 1,
+          "id": "lzd_cleanser_049",
+          "skor": 9.3458,
+          "judul": "3 BOTOL ZAWA SKINCARE ORI HIJAU KOSMETIK MURAH",
+          "url": "https://www.lazada.co.id/products/pdp-i7871162091.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_moisturizer_012",
+          "skor": 8.7669,
+          "judul": "Krim Wajah Kaya Kolagen 50g Melembapkan Kulit Wajah Membantu Mengurangi Rasa Kering Pada Kulit Mendukung Perawatan Kulit Setelah Cuci Muka Cocok Untuk Remaja Hingga Dewasa Rutinitas Perawatan Kulit Malam Hari",
+          "url": "https://www.lazada.co.id/products/pdp-i18891040567.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_moisturizer_026",
+          "skor": 8.173,
+          "judul": "PIGEON Teens Moisturizer For All Skin Types | Pigeon Teen Acne Ranger Moisturizer 20ml 50ml / Pelembap Kulit Remaja / Kulit Kering dan Normal / Moisturizing & Hydrating - GRATIS ONGKIR",
+          "url": "https://www.lazada.co.id/products/pdp-i8226932922.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_moisturizer_020",
+          "skor": 8.0991,
+          "judul": "PIGEON Teens Moisturizer untuk Semua Jenis Kulit - 20ml & 50ml | Pelembap Kulit Remaja | Kulit Kering & Normal | Melembapkan & Menghidrasi",
+          "url": "https://www.lazada.co.id/products/pdp-i8126624397.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_moisturizer_017",
+          "skor": 7.9623,
+          "judul": "Skincare Penghalus Kulit Wajah Krim Pelembab Wajah Anti Kulit Kering Moisturizer Wajah Untuk Kulit Berminyak dan Kusam Cream Wajah Whitening Cream Meratakan Tekstur Kulit Wajah Akibat Jerawat Kelly Pearl Cream 5g dan 15gr BPOM Ori Krim Siang Malam Glowing",
+          "url": "https://www.lazada.co.id/products/pdp-i6557846297.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_moisturizer_008",
+          "skor": 7.5867,
+          "judul": "PIGEON TEENS Moisturizer For All Skin Types 20ml",
+          "url": "https://www.lazada.co.id/products/pdp-i6833706763.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_serum_030",
+          "skor": 6.4703,
+          "judul": "TERMURAH !! Images Face Serum Ajaib Viral 30 ml ORIGINAL Whitening Anti Penuaan Dini Moisturizing Serum Wajah Glowing dan Putih Serum Wajah Buat Cowok Wanita / Serum Glowing Wajah Pemutih Mengecilkan Pori Anti Penuaan Pelembab Wajah Perawatan Kulit Kering",
+          "url": "https://www.lazada.co.id/products/pdp-i8306450419.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_serum_043",
+          "skor": 6.068,
+          "judul": "Pengecil Pori Face Serum Anti-Aging Anti-Wrinkle Essence Whitening Moisturizing Exfoliating Shrink Pores Fade Fine Lines Care -Wajah Glowing Pemutih Mengecilkan Pori Anti-Penuaan Pelembab Wajah Esensi Perawatan Kulit Kering 30ML",
+          "url": "https://www.lazada.co.id/products/pdp-i8186752215.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_cleanser_033",
+          "skor": 5.9152,
+          "judul": "Pembersih Wajah Cetaphil Gentle Skin Cleanser Pembersih Wajah Cuci Muka 500ml Untuk Semua Jenis Kulit / Untuk Kulit Sensitif / Cuci Muka Tidak Mengering / dengan Gliserin Vitamin B3 Niacinamide Vitamin B5 Panthenol / Bebas Paraben / Hipoalergenik",
+          "url": "https://www.lazada.co.id/products/pdp-i8720534694.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_moisturizer_032",
+          "skor": 5.7035,
+          "judul": "Ginseng Essence Collagen Cream 120g Anti Kerut Ginseng Serum Hydrating Anti Aging Serum Wajah Kulit Wajah Glowing Soothing Anti-penuaan Rough Essence Cream Moisturizing Mengencangkan Kulit Wajah Cream Collagen",
+          "url": "https://www.lazada.co.id/products/pdp-i8271760060.html"
+        }
+      ],
+      "top10_sesudah": [
+        {
+          "rank": 1,
+          "id": "lzd_moisturizer_026",
+          "skor": 10.1747,
+          "judul": "PIGEON Teens Moisturizer For All Skin Types | Pigeon Teen Acne Ranger Moisturizer 20ml 50ml / Pelembap Kulit Remaja / Kulit Kering dan Normal / Moisturizing & Hydrating - GRATIS ONGKIR",
+          "url": "https://www.lazada.co.id/products/pdp-i8226932922.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_moisturizer_020",
+          "skor": 9.5612,
+          "judul": "PIGEON Teens Moisturizer untuk Semua Jenis Kulit - 20ml & 50ml | Pelembap Kulit Remaja | Kulit Kering & Normal | Melembapkan & Menghidrasi",
+          "url": "https://www.lazada.co.id/products/pdp-i8126624397.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_cleanser_049",
+          "skor": 9.3458,
+          "judul": "3 BOTOL ZAWA SKINCARE ORI HIJAU KOSMETIK MURAH",
+          "url": "https://www.lazada.co.id/products/pdp-i7871162091.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_moisturizer_017",
+          "skor": 9.1174,
+          "judul": "Skincare Penghalus Kulit Wajah Krim Pelembab Wajah Anti Kulit Kering Moisturizer Wajah Untuk Kulit Berminyak dan Kusam Cream Wajah Whitening Cream Meratakan Tekstur Kulit Wajah Akibat Jerawat Kelly Pearl Cream 5g dan 15gr BPOM Ori Krim Siang Malam Glowing",
+          "url": "https://www.lazada.co.id/products/pdp-i6557846297.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_moisturizer_008",
+          "skor": 8.889,
+          "judul": "PIGEON TEENS Moisturizer For All Skin Types 20ml",
+          "url": "https://www.lazada.co.id/products/pdp-i6833706763.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_moisturizer_012",
+          "skor": 8.7669,
+          "judul": "Krim Wajah Kaya Kolagen 50g Melembapkan Kulit Wajah Membantu Mengurangi Rasa Kering Pada Kulit Mendukung Perawatan Kulit Setelah Cuci Muka Cocok Untuk Remaja Hingga Dewasa Rutinitas Perawatan Kulit Malam Hari",
+          "url": "https://www.lazada.co.id/products/pdp-i18891040567.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_moisturizer_038",
+          "skor": 7.012,
+          "judul": "Moisturizer Gel 50gr/Viva Moisturizer Gel 50g/Pelembap Wajah Niacinamide & Cica | Glowing | Acne | Hydra Lift/Viva Pelembab Wajah/Moisturizer Cream / Moisturizer gel Viva/ Viva Kosmetik Moisturizer/Moist",
+          "url": "https://www.lazada.co.id/products/pdp-i18857077341.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_moisturizer_001",
+          "skor": 6.5828,
+          "judul": "YESSICA’s Goat Milk Moisturizer Cream 50g / 25g - Nourishing | Moisturizing | Hydration Skin Pelembab Wajah",
+          "url": "https://www.lazada.co.id/products/pdp-i8196578230.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_serum_030",
+          "skor": 6.4703,
+          "judul": "TERMURAH !! Images Face Serum Ajaib Viral 30 ml ORIGINAL Whitening Anti Penuaan Dini Moisturizing Serum Wajah Glowing dan Putih Serum Wajah Buat Cowok Wanita / Serum Glowing Wajah Pemutih Mengecilkan Pori Anti Penuaan Pelembab Wajah Perawatan Kulit Kering",
+          "url": "https://www.lazada.co.id/products/pdp-i8306450419.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_moisturizer_040",
+          "skor": 6.3933,
+          "judul": "skin nice 7x ceramide moistrezer wajah 50gr bpom amqn",
+          "url": "https://www.lazada.co.id/products/pdp-i8160698847.html"
+        }
+      ]
+    },
+    {
+      "query": "serum mencerahkan wajah",
+      "term_sebelum": [
+        "serum",
+        "cerah",
+        "wajah"
+      ],
+      "term_sesudah": {
+        "serum": 1.0,
+        "cerah": 1.0,
+        "wajah": 1.0,
+        "glowing": 0.5,
+        "brightening": 0.5,
+        "muka": 0.5
+      },
+      "dok_cocok": [
+        194,
+        197
+      ],
+      "top10_sebelum": [
+        {
+          "rank": 1,
+          "id": "lzd_serum_027",
+          "skor": 7.7287,
+          "judul": "Aboveboard Full Pathway Radiance Serum Untuk Kulit Cerah",
+          "url": "https://www.lazada.co.id/products/pdp-i18907496466.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_serum_019",
+          "skor": 7.597,
+          "judul": "Animate 5x Active Whitening Facial Serum 20 ml / Serum Wajah Untuk Mencerahkan & Melembapkan Kulit",
+          "url": "https://www.lazada.co.id/products/pdp-i6991800187.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_serum_023",
+          "skor": 7.4435,
+          "judul": "( PROMO ) toner pembersih wajah,flek hitam dan bruntusan selama 7 hari jadi cerah",
+          "url": "https://www.lazada.co.id/products/pdp-i18827300363.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_serum_033",
+          "skor": 7.3535,
+          "judul": "( BERCAHAYA ) toner pembersih wajah,flek hitam dan bruntusan selama 7 hari jadi cerah",
+          "url": "https://www.lazada.co.id/products/pdp-i18827719223.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_serum_037",
+          "skor": 6.8156,
+          "judul": "SADOER 4 In 1 Serum Anti Aging Mencerahkan Kulit Whitening Serum 30ML 100% Original Facial Serum Pemutih Glowing Wajah Anti Wrinkle Menghilangkan Flek Niacinamide Moisturizing Essence",
+          "url": "https://www.lazada.co.id/products/pdp-i8149952954.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_serum_024",
+          "skor": 6.8118,
+          "judul": "SADOER 4 In 1 Facial Serum Brightening untuk Mencerahkan dan Meratakan Warna Kulit Wajah with Niacinamide Pelembab Wajah untuk Memperbaiki Skin Barrier dan Menghidrasi Kulit with Hyaluronic Acid, Ceramide【BPOM】",
+          "url": "https://www.lazada.co.id/products/pdp-i8135608313.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_serum_003",
+          "skor": 6.7068,
+          "judul": "Pigeon Teens Brightening Perawatan Kulit Wajah Anak Remaja | Bright Heroes Mencerahkan dan Melembabkan Kulit Muka",
+          "url": "https://www.lazada.co.id/products/pdp-i8291096119.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_serum_041",
+          "skor": 6.647,
+          "judul": "OMG Oh My Glow Peach Glowing Serum Indonesia / Serum Wajah 20ml / Peach Extract + Niacinamide 10% / Kulit Cerah Samarkan Noda Hitam Dalam 14 Hari / Mencerahkan Pencerah / Skincare Facial Care Muka / Series Glow Kit / Face Wash Toner Cream / Mugwort Acne",
+          "url": "https://www.lazada.co.id/products/pdp-i7571548758.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_serum_025",
+          "skor": 6.6043,
+          "judul": "Animate 5x Active Whitening Facial Serum 20 ml Mencerahkan",
+          "url": "https://www.lazada.co.id/products/pdp-i7938664151.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_serum_011",
+          "skor": 6.5647,
+          "judul": "POND'S bright beauty serum day crem 20g",
+          "url": "https://www.lazada.co.id/products/pdp-i6677456613.html"
+        }
+      ],
+      "top10_sesudah": [
+        {
+          "rank": 1,
+          "id": "lzd_serum_003",
+          "skor": 10.2779,
+          "judul": "Pigeon Teens Brightening Perawatan Kulit Wajah Anak Remaja | Bright Heroes Mencerahkan dan Melembabkan Kulit Muka",
+          "url": "https://www.lazada.co.id/products/pdp-i8291096119.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_serum_032",
+          "skor": 9.3014,
+          "judul": "Morning Glowing Byout Skincare ORI Halal BPOM",
+          "url": "https://www.lazada.co.id/products/pdp-i7013240020.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_serum_041",
+          "skor": 8.625,
+          "judul": "OMG Oh My Glow Peach Glowing Serum Indonesia / Serum Wajah 20ml / Peach Extract + Niacinamide 10% / Kulit Cerah Samarkan Noda Hitam Dalam 14 Hari / Mencerahkan Pencerah / Skincare Facial Care Muka / Series Glow Kit / Face Wash Toner Cream / Mugwort Acne",
+          "url": "https://www.lazada.co.id/products/pdp-i7571548758.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_serum_024",
+          "skor": 8.4057,
+          "judul": "SADOER 4 In 1 Facial Serum Brightening untuk Mencerahkan dan Meratakan Warna Kulit Wajah with Niacinamide Pelembab Wajah untuk Memperbaiki Skin Barrier dan Menghidrasi Kulit with Hyaluronic Acid, Ceramide【BPOM】",
+          "url": "https://www.lazada.co.id/products/pdp-i8135608313.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_serum_017",
+          "skor": 8.0773,
+          "judul": "Fantasise Beauty 4 In 1 Serum Anti Aging Mencerahkan Kulit Whitening Serum 30ML 100% Original Facial Serum Pemutih Glowing Wajah Anti Wrinkle Menghilangkan Flek Niacinamide Moisturizing Essence",
+          "url": "https://www.lazada.co.id/products/pdp-i8099632917.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_serum_037",
+          "skor": 7.8941,
+          "judul": "SADOER 4 In 1 Serum Anti Aging Mencerahkan Kulit Whitening Serum 30ML 100% Original Facial Serum Pemutih Glowing Wajah Anti Wrinkle Menghilangkan Flek Niacinamide Moisturizing Essence",
+          "url": "https://www.lazada.co.id/products/pdp-i8149952954.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_serum_027",
+          "skor": 7.7287,
+          "judul": "Aboveboard Full Pathway Radiance Serum Untuk Kulit Cerah",
+          "url": "https://www.lazada.co.id/products/pdp-i18907496466.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_serum_019",
+          "skor": 7.597,
+          "judul": "Animate 5x Active Whitening Facial Serum 20 ml / Serum Wajah Untuk Mencerahkan & Melembapkan Kulit",
+          "url": "https://www.lazada.co.id/products/pdp-i6991800187.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_serum_023",
+          "skor": 7.4435,
+          "judul": "( PROMO ) toner pembersih wajah,flek hitam dan bruntusan selama 7 hari jadi cerah",
+          "url": "https://www.lazada.co.id/products/pdp-i18827300363.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_serum_033",
+          "skor": 7.3535,
+          "judul": "( BERCAHAYA ) toner pembersih wajah,flek hitam dan bruntusan selama 7 hari jadi cerah",
+          "url": "https://www.lazada.co.id/products/pdp-i18827719223.html"
+        }
+      ]
+    },
+    {
+      "query": "backpack tahan air",
+      "term_sebelum": [
+        "backpack",
+        "tahan",
+        "air"
+      ],
+      "term_sesudah": {
+        "backpack": 1.0,
+        "tahan": 1.0,
+        "air": 1.0,
+        "ransel": 0.5
+      },
+      "dok_cocok": [
+        97,
+        104
+      ],
+      "top10_sebelum": [
+        {
+          "rank": 1,
+          "id": "lzd_tas_001",
+          "skor": 10.4104,
+          "judul": "FREE GIFT l Tas Ransel Kalibre Backpack",
+          "url": "https://www.lazada.co.id/products/pdp-i8830810219.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_tas_006",
+          "skor": 9.1792,
+          "judul": "WEIXIER B709 Tas Punggung Pria Ransel Laptop Backpack Anti Air WX-OS",
+          "url": "https://www.lazada.co.id/products/pdp-i8688550934.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_tas_032",
+          "skor": 8.0417,
+          "judul": "PURAAMA -Tas Serut Gendong Anti Air Pria Wanita Motif Metal",
+          "url": "https://www.lazada.co.id/products/pdp-i7293700761.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_tas_039",
+          "skor": 7.6971,
+          "judul": "Tas Selempang Pria Slingbag Pria Trendy Tahan Air Tas Pundak Terbaru",
+          "url": "https://www.lazada.co.id/products/pdp-i6918396643.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_jacket_018",
+          "skor": 6.3797,
+          "judul": "Jaket Parasut Bolak Balik Unisex - Desain Modern, Warna Solid, Bahan Tahan Air",
+          "url": "https://www.lazada.co.id/products/pdp-i7960112976.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_tas_013",
+          "skor": 6.0716,
+          "judul": "[BISA COD] SUZY Slingbag Dompet Tas Hp Mini Tas Selempang Wanita",
+          "url": "https://www.lazada.co.id/products/pdp-i6103752326.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_tas_018",
+          "skor": 6.0459,
+          "judul": "TAS RANSELBOMBER PRIA BACKPACK TERMURAH RANSEL SEKOLAH PRIA ANAK REMAJA DEWASA TAS RANSEL PRIA TERBARU TAS PUNGGUNG FASHION KANVAS",
+          "url": "https://www.lazada.co.id/products/pdp-i1153582965.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_jacket_005",
+          "skor": 5.9963,
+          "judul": "ZHAGO Jaket Bolak Balik Pria Dan Wanita Tasalan Jn 80% tahan air Dan angin Semua musim",
+          "url": "https://www.lazada.co.id/products/pdp-i8339614793.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_tas_015",
+          "skor": 5.552,
+          "judul": "[[CHUNJI]] TAS RANSEL PRIA KANVAS TEBAL TREN BACKPACK FASHION PRIA KAPASITAS BESAR TAS LOPTOP TAS SEKOLAH MAHASISWA",
+          "url": "https://www.lazada.co.id/products/pdp-i999798540.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_tas_035",
+          "skor": 5.4007,
+          "judul": "Tas serut Multifungsi terbaru bahan taslan waterproof/ransel anak anak dan dewasa",
+          "url": "https://www.lazada.co.id/products/pdp-i8234460076.html"
+        }
+      ],
+      "top10_sesudah": [
+        {
+          "rank": 1,
+          "id": "lzd_tas_001",
+          "skor": 12.0088,
+          "judul": "FREE GIFT l Tas Ransel Kalibre Backpack",
+          "url": "https://www.lazada.co.id/products/pdp-i8830810219.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_tas_006",
+          "skor": 10.5452,
+          "judul": "WEIXIER B709 Tas Punggung Pria Ransel Laptop Backpack Anti Air WX-OS",
+          "url": "https://www.lazada.co.id/products/pdp-i8688550934.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_tas_018",
+          "skor": 8.3317,
+          "judul": "TAS RANSELBOMBER PRIA BACKPACK TERMURAH RANSEL SEKOLAH PRIA ANAK REMAJA DEWASA TAS RANSEL PRIA TERBARU TAS PUNGGUNG FASHION KANVAS",
+          "url": "https://www.lazada.co.id/products/pdp-i1153582965.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_tas_032",
+          "skor": 8.0417,
+          "judul": "PURAAMA -Tas Serut Gendong Anti Air Pria Wanita Motif Metal",
+          "url": "https://www.lazada.co.id/products/pdp-i7293700761.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_tas_039",
+          "skor": 7.6971,
+          "judul": "Tas Selempang Pria Slingbag Pria Trendy Tahan Air Tas Pundak Terbaru",
+          "url": "https://www.lazada.co.id/products/pdp-i6918396643.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_tas_015",
+          "skor": 7.5548,
+          "judul": "[[CHUNJI]] TAS RANSEL PRIA KANVAS TEBAL TREN BACKPACK FASHION PRIA KAPASITAS BESAR TAS LOPTOP TAS SEKOLAH MAHASISWA",
+          "url": "https://www.lazada.co.id/products/pdp-i999798540.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_tas_035",
+          "skor": 6.8124,
+          "judul": "Tas serut Multifungsi terbaru bahan taslan waterproof/ransel anak anak dan dewasa",
+          "url": "https://www.lazada.co.id/products/pdp-i8234460076.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_jacket_018",
+          "skor": 6.3797,
+          "judul": "Jaket Parasut Bolak Balik Unisex - Desain Modern, Warna Solid, Bahan Tahan Air",
+          "url": "https://www.lazada.co.id/products/pdp-i7960112976.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_tas_013",
+          "skor": 6.0716,
+          "judul": "[BISA COD] SUZY Slingbag Dompet Tas Hp Mini Tas Selempang Wanita",
+          "url": "https://www.lazada.co.id/products/pdp-i6103752326.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_jacket_005",
+          "skor": 5.9963,
+          "judul": "ZHAGO Jaket Bolak Balik Pria Dan Wanita Tasalan Jn 80% tahan air Dan angin Semua musim",
+          "url": "https://www.lazada.co.id/products/pdp-i8339614793.html"
+        }
+      ]
+    },
+    {
+      "query": "rok kasual",
+      "term_sebelum": [
+        "rok",
+        "kasual"
+      ],
+      "term_sesudah": {
+        "rok": 1.0,
+        "kasual": 1.0,
+        "skirt": 0.5
+      },
+      "dok_cocok": [
+        89,
+        89
+      ],
+      "top10_sebelum": [
+        {
+          "rank": 1,
+          "id": "lzd_rok_048",
+          "skor": 4.5726,
+          "judul": "MICOLE-ROK PLISKET MOTIF/Rok panjang/ rok panjang korean / rok plisket panjang / rok panjang bestseller/ long skirt motif/ rok panjang korean/ rok plisket",
+          "url": "https://www.lazada.co.id/products/pdp-i8132598886.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_rok_023",
+          "skor": 4.5506,
+          "judul": "Rok Line A / Rok Model A / Rok A Line / Rok Panjang Dewasa",
+          "url": "https://www.lazada.co.id/products/pdp-i5968180740.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_rok_006",
+          "skor": 4.4832,
+          "judul": "Rok Plisket Premium Motif Polkadot // Rok Polkadot // Rok Wanita // Rok Terbaru Dan Terlaris",
+          "url": "https://www.lazada.co.id/products/pdp-i8218148616.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_rok_038",
+          "skor": 4.4144,
+          "judul": "JD rok A / Rok Scuba Panjang /Rok Muslim / Rok Polos / rok kerja bawahan wanita",
+          "url": "https://www.lazada.co.id/products/pdp-i8666382138.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_rok_025",
+          "skor": 4.297,
+          "judul": "ROK JUMBO PLISKET/ROK MAYUNG/ROK PLISKET/ROK PANJANG/TERLARIS",
+          "url": "https://www.lazada.co.id/products/pdp-i8640578801.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_rok_047",
+          "skor": 4.2906,
+          "judul": "PROMO Rok Plisket Wanita Premium",
+          "url": "https://www.lazada.co.id/products/pdp-i8218976462.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_rok_037",
+          "skor": 4.238,
+          "judul": "ROK KLOK PREMIUM MOTIF BUNGA ROK KLOK PLISKET DEWASA ROK REMPEL MOTIF JUMBO TEBAL HALUS BAYAR DI TEMPAT",
+          "url": "https://www.lazada.co.id/products/pdp-i6650920715.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_rok_032",
+          "skor": 4.2354,
+          "judul": "ROK PLISKET MOTIF BUNGA ANGGREK / ROK SKIRT ANGGREK / KOREAN STYLE",
+          "url": "https://www.lazada.co.id/products/pdp-i8804428541.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_rok_011",
+          "skor": 4.1512,
+          "judul": "ROK PLISKET REMPEL BESAR PART 1",
+          "url": "https://www.lazada.co.id/products/pdp-i7249974519.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_rok_031",
+          "skor": 4.1385,
+          "judul": "ROK PLISKET SUPER PREMIUM REMPEL BESAR Bawahan Wanita Rok Plisket Panjang Wanita Terbaru Simple",
+          "url": "https://www.lazada.co.id/products/pdp-i5407674144.html"
+        }
+      ],
+      "top10_sesudah": [
+        {
+          "rank": 1,
+          "id": "lzd_rok_033",
+          "skor": 7.0444,
+          "judul": "Audy Skirt Loose Korean Maxi Skirt Rok Flare Basic Wanita Maxi Skirt Rok Panjang Wanita",
+          "url": "https://www.lazada.co.id/products/pdp-i8224256109.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_rok_009",
+          "skor": 7.0166,
+          "judul": "Umbrella Skirt - Korean Loose Maxi Skirt Rok Wanita Anti Kusut Polyester - Rok Flare Wanita - Rok Basic Polos - Maxi Skirt Rok Panjang Wanita - Audy Skirt",
+          "url": "https://www.lazada.co.id/products/pdp-i8321798795.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_rok_032",
+          "skor": 6.7489,
+          "judul": "ROK PLISKET MOTIF BUNGA ANGGREK / ROK SKIRT ANGGREK / KOREAN STYLE",
+          "url": "https://www.lazada.co.id/products/pdp-i8804428541.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_rok_048",
+          "skor": 6.6705,
+          "judul": "MICOLE-ROK PLISKET MOTIF/Rok panjang/ rok panjang korean / rok plisket panjang / rok panjang bestseller/ long skirt motif/ rok panjang korean/ rok plisket",
+          "url": "https://www.lazada.co.id/products/pdp-i8132598886.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_rok_046",
+          "skor": 6.5625,
+          "judul": "Faeyza - Audy Skirt Rok Payung Korean Loose Maxi Skirt Rok Wanita Anti Kusut Rok Span Flare Wanita Rok Basic Polos Maxi Skirt Rok Panjang Wanita",
+          "url": "https://www.lazada.co.id/products/pdp-i8346788625.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_rok_018",
+          "skor": 5.9031,
+          "judul": "QUTBY - Rok A Line Panjang Wanita Korean Skirt Jumbo Muat BB 45-110KG",
+          "url": "https://www.lazada.co.id/products/pdp-i18900699707.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_rok_049",
+          "skor": 5.8152,
+          "judul": "ROK PLISKET DEWASA / PLEATED SKIRT PAYUNG PREMIUM KOSHIBO CREPE/ KOREAN CREPE TEBAL / REAL PICK",
+          "url": "https://www.lazada.co.id/products/pdp-i6525828368.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_rok_008",
+          "skor": 5.1965,
+          "judul": "(BISA COD) Rok Plisket Mayung Mexi Skirt Rempel Besar Panjang 95 cm",
+          "url": "https://www.lazada.co.id/products/pdp-i3024442531.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_rok_036",
+          "skor": 4.7521,
+          "judul": "Rok Kerja Model A Murah Office Skirt Rok Kantor Karet Hitam Panjang Jumbo M - L8",
+          "url": "https://www.lazada.co.id/products/pdp-i6790318521.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_rok_023",
+          "skor": 4.5506,
+          "judul": "Rok Line A / Rok Model A / Rok A Line / Rok Panjang Dewasa",
+          "url": "https://www.lazada.co.id/products/pdp-i5968180740.html"
+        }
+      ]
+    },
+    {
+      "query": "topi pria",
+      "term_sebelum": [
+        "topi",
+        "pria"
+      ],
+      "term_sesudah": {
+        "topi": 1.0,
+        "pria": 1.0,
+        "cap": 0.5,
+        "cowok": 0.5
+      },
+      "dok_cocok": [
+        98,
+        99
+      ],
+      "top10_sebelum": [
+        {
+          "rank": 1,
+          "id": "lzd_topi_046",
+          "skor": 6.5964,
+          "judul": "PROMO Topi Baseball Sport Cap Style Pria Wanita Terlaris",
+          "url": "https://www.lazada.co.id/products/pdp-i8341626127.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_topi_045",
+          "skor": 6.5413,
+          "judul": "PROMO Topi fashion challenge pria/wanita|Topi Baseball distro||Topi baseball pria||Topi bergaya JS45A",
+          "url": "https://www.lazada.co.id/products/pdp-i7945296543.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_topi_024",
+          "skor": 6.5332,
+          "judul": "TOPI DISTRO Baseball Pria - Topi Baseball",
+          "url": "https://www.lazada.co.id/products/pdp-i7733994791.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_topi_016",
+          "skor": 6.4542,
+          "judul": "TERLARIS Topi NY New York Topi Baseball Pria Wanita BEST SELLER gratis ongkir topi baseball pria wanita unisex ny terbaru topi ney york terbaru",
+          "url": "https://www.lazada.co.id/products/pdp-i8330234093.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_tas_048",
+          "skor": 6.3879,
+          "judul": "PROMO BELI 1 GRATIS 1 - TAS SELEMPANG PRIA WATERPROOF GRATIS TOPI ADVENTURE",
+          "url": "https://www.lazada.co.id/products/pdp-i8775624889.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_topi_034",
+          "skor": 6.3398,
+          "judul": "Topi metal topi snapback topi anak muda jaman sekarang topi punk topi baseball pria",
+          "url": "https://www.lazada.co.id/products/pdp-i8079832442.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_topi_003",
+          "skor": 6.2795,
+          "judul": "TOPI BASEBAL PRIA WANITAfree ongkir Topi Baseball Cap : Sport Cap Style COD",
+          "url": "https://www.lazada.co.id/products/pdp-i8332750297.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_topi_025",
+          "skor": 6.2762,
+          "judul": "Topi Polo Caps Topi Taseball Topi Pria Wanita Topi Distro Topi Premium",
+          "url": "https://www.lazada.co.id/products/pdp-i18833950277.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_topi_022",
+          "skor": 6.2748,
+          "judul": "Topi Pria Distro Keren 2026 Topi BaseBall Pria Dewasa Casual Murah Topi Wanita Korea Cowok Cewek",
+          "url": "https://www.lazada.co.id/products/pdp-i5760150327.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_topi_017",
+          "skor": 6.2687,
+          "judul": "Topi Snapback Hip Hop Hight Quality Bordir Untuk Pria Dan Wanita Dewasa Keren skena",
+          "url": "https://www.lazada.co.id/products/pdp-i8371264450.html"
+        }
+      ],
+      "top10_sesudah": [
+        {
+          "rank": 1,
+          "id": "lzd_topi_046",
+          "skor": 9.4415,
+          "judul": "PROMO Topi Baseball Sport Cap Style Pria Wanita Terlaris",
+          "url": "https://www.lazada.co.id/products/pdp-i8341626127.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_topi_003",
+          "skor": 9.3196,
+          "judul": "TOPI BASEBAL PRIA WANITAfree ongkir Topi Baseball Cap : Sport Cap Style COD",
+          "url": "https://www.lazada.co.id/products/pdp-i8332750297.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_topi_018",
+          "skor": 8.402,
+          "judul": "Maystar Topi Baseball Topi Pria Bordir RELIABLE Baseball Cap Korean Style Topi Wanita A62",
+          "url": "https://www.lazada.co.id/products/pdp-i18866622609.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_topi_026",
+          "skor": 8.1485,
+          "judul": "Topi Baseball Import Boston Quality Premium Topi Baseball Pria Wanita cap",
+          "url": "https://www.lazada.co.id/products/pdp-i8371072819.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_topi_020",
+          "skor": 8.026,
+          "judul": "PROMO GRATIS ONGKIR Topi Baseball Import WEEKEND OFFENDER / Topi Pria Distro Import Keren Terbaru 2021 Topi Pria Distro Topi Baseball Wanita Dewasa Keren Cowok Cewek Thanksom Weekend Offen",
+          "url": "https://www.lazada.co.id/products/pdp-i5896648536.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_topi_022",
+          "skor": 8.0079,
+          "judul": "Topi Pria Distro Keren 2026 Topi BaseBall Pria Dewasa Casual Murah Topi Wanita Korea Cowok Cewek",
+          "url": "https://www.lazada.co.id/products/pdp-i5760150327.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_topi_009",
+          "skor": 7.5375,
+          "judul": "Topi LA Fitted / Topi Snapback Los Angeles Dodgers LA Bordir Build Up Caps Aksesoris Pria Wanita Dewasa",
+          "url": "https://www.lazada.co.id/products/pdp-i8679286143.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_topi_021",
+          "skor": 7.4859,
+          "judul": "Baru Topi Baseball Distro Cap Sport Classic Bordir / Topi Pria Wanita Sport Outdoor Unisex Kualitas Premium",
+          "url": "https://www.lazada.co.id/products/pdp-i8068354663.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_topi_010",
+          "skor": 7.1797,
+          "judul": "New Promo Topi Distro Baseball Model New York Produk Terbaru 2022 - Topi Pria Wanita/Unisex Kekinian Terlaris - Topi Baseball Golf Cap NY New Bayar Ditempat",
+          "url": "https://www.lazada.co.id/products/pdp-i6826400645.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_topi_045",
+          "skor": 6.5413,
+          "judul": "PROMO Topi fashion challenge pria/wanita|Topi Baseball distro||Topi baseball pria||Topi bergaya JS45A",
+          "url": "https://www.lazada.co.id/products/pdp-i7945296543.html"
+        }
+      ]
+    },
+    {
+      "query": "kulit berjerawat",
+      "term_sebelum": [
+        "kulit",
+        "jerawat"
+      ],
+      "term_sesudah": {
+        "kulit": 1.0,
+        "jerawat": 1.0,
+        "acne": 0.5
+      },
+      "dok_cocok": [
+        153,
+        161
+      ],
+      "top10_sebelum": [
+        {
+          "rank": 1,
+          "id": "lzd_serum_005",
+          "skor": 6.2946,
+          "judul": "NEZZMG ECER SKINCARE NORMAL & ACNE BPOM 100%ORIGINAL",
+          "url": "https://www.lazada.co.id/products/pdp-i1220312809.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_cleanser_031",
+          "skor": 5.5864,
+          "judul": "SCORA All Produk / Scora Moisturizer / Scora Salicylic Acid Panthenol Gentle Low pH Cleanser / Scora Arbutin Serum",
+          "url": "https://www.lazada.co.id/products/pdp-i8313954612.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_cleanser_018",
+          "skor": 5.5787,
+          "judul": "Low pH Gel Cleanser BPOM 100g Whitening Facial Wash with 5X Complex Acid Pemutih Penghilang Flek Hitam Membandel Pembersih Jerawat Dan Komedo Mencerahkan Kulit Kontrol Minyak Mengecilkan pori-pori Eksfoliasi Wajah Mengangkat Sel Kulit Mati",
+          "url": "https://www.lazada.co.id/products/pdp-i8720860421.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_cleanser_007",
+          "skor": 5.3931,
+          "judul": "100g Blueberry Cleanser Foam BPOM Bright + Oil Control Facial Wash Untuk Kulit Jerawat Pemutih Penghilang Flek Hitam Membandel Kontrol Minyak Pembersih Jerawat Dan Komedo Mencerahkan Kulit Anti Penuaan Melembabkan Membersihkan pori-pori",
+          "url": "https://www.lazada.co.id/products/pdp-i8674568193.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_serum_044",
+          "skor": 5.3078,
+          "judul": "Glycore 8 Cream 10 Gr / Glycolic Acid 8% / Krim Flek Hitam / Bekas Jerawat",
+          "url": "https://www.lazada.co.id/products/pdp-i7994996163.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_moisturizer_017",
+          "skor": 5.2867,
+          "judul": "Skincare Penghalus Kulit Wajah Krim Pelembab Wajah Anti Kulit Kering Moisturizer Wajah Untuk Kulit Berminyak dan Kusam Cream Wajah Whitening Cream Meratakan Tekstur Kulit Wajah Akibat Jerawat Kelly Pearl Cream 5g dan 15gr BPOM Ori Krim Siang Malam Glowing",
+          "url": "https://www.lazada.co.id/products/pdp-i6557846297.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_moisturizer_035",
+          "skor": 4.9557,
+          "judul": "Cream Pelembab Muka Pemutih Kulit Wajah Glowing Pemutih Kulit Wajah BPOM Whitening Cream Meratakan Tekstur Kulit Wajah Akibat Jerawat Kelly Pearl Cream 5g dan 15gr BPOM Ori Krim Siang Malam Glowing Penghilang Bekas Jerawat Dan Flek Hitam Moisturizer Wajah",
+          "url": "https://www.lazada.co.id/products/pdp-i6558174106.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_skincare_037",
+          "skor": 4.9465,
+          "judul": "IMPLORA Essential Sheet Mask 25g | Masker Wajah",
+          "url": "https://www.lazada.co.id/products/pdp-i8079990783.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_serum_036",
+          "skor": 4.8596,
+          "judul": "Pigeon Teens Paket Lengkap Skincare Kulit Glowing Kulit Kusam Kulit Mencerahkan Kulit Berjerawat",
+          "url": "https://www.lazada.co.id/products/pdp-i8315590849.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_serum_050",
+          "skor": 4.6944,
+          "judul": "BPOM MANDELA BEAUTY CARE mandela skincare Mbc skincare untuk plek jerawat dan kusam",
+          "url": "https://www.lazada.co.id/products/pdp-i6785310048.html"
+        }
+      ],
+      "top10_sesudah": [
+        {
+          "rank": 1,
+          "id": "lzd_serum_005",
+          "skor": 7.5139,
+          "judul": "NEZZMG ECER SKINCARE NORMAL & ACNE BPOM 100%ORIGINAL",
+          "url": "https://www.lazada.co.id/products/pdp-i1220312809.html"
+        },
+        {
+          "rank": 2,
+          "id": "lzd_cleanser_031",
+          "skor": 5.5864,
+          "judul": "SCORA All Produk / Scora Moisturizer / Scora Salicylic Acid Panthenol Gentle Low pH Cleanser / Scora Arbutin Serum",
+          "url": "https://www.lazada.co.id/products/pdp-i8313954612.html"
+        },
+        {
+          "rank": 3,
+          "id": "lzd_cleanser_018",
+          "skor": 5.5787,
+          "judul": "Low pH Gel Cleanser BPOM 100g Whitening Facial Wash with 5X Complex Acid Pemutih Penghilang Flek Hitam Membandel Pembersih Jerawat Dan Komedo Mencerahkan Kulit Kontrol Minyak Mengecilkan pori-pori Eksfoliasi Wajah Mengangkat Sel Kulit Mati",
+          "url": "https://www.lazada.co.id/products/pdp-i8720860421.html"
+        },
+        {
+          "rank": 4,
+          "id": "lzd_serum_038",
+          "skor": 5.4791,
+          "judul": "CHALONESE Komplit Paket Skincare Premium - Pencerah Kulit, Perawatan Anti-Acne & Whitening, SPF 50+, BPOM",
+          "url": "https://www.lazada.co.id/products/pdp-i8210056459.html"
+        },
+        {
+          "rank": 5,
+          "id": "lzd_serum_028",
+          "skor": 5.4701,
+          "judul": "Justmine Remove Glow Jelly Acne More ( untuk flek mambandel , jerawat, kusam ) original 100%",
+          "url": "https://www.lazada.co.id/products/pdp-i5851942191.html"
+        },
+        {
+          "rank": 6,
+          "id": "lzd_serum_002",
+          "skor": 5.4187,
+          "judul": "NEZZMG SKINCARE PLATINUM X REGULER ( NORMAL x ACNE )",
+          "url": "https://www.lazada.co.id/products/pdp-i6796700932.html"
+        },
+        {
+          "rank": 7,
+          "id": "lzd_cleanser_007",
+          "skor": 5.3931,
+          "judul": "100g Blueberry Cleanser Foam BPOM Bright + Oil Control Facial Wash Untuk Kulit Jerawat Pemutih Penghilang Flek Hitam Membandel Kontrol Minyak Pembersih Jerawat Dan Komedo Mencerahkan Kulit Anti Penuaan Melembabkan Membersihkan pori-pori",
+          "url": "https://www.lazada.co.id/products/pdp-i8674568193.html"
+        },
+        {
+          "rank": 8,
+          "id": "lzd_cleanser_050",
+          "skor": 5.3092,
+          "judul": "Clean & Clear Foaming Face Wash / Oil Free & Glowing Skin 100/50ml - Cegah Jerawat Dengan Lawan 99.9% Bakteri / Acne / Jerawat / Skin Care / Pembersih Muka / - BISA COD",
+          "url": "https://www.lazada.co.id/products/pdp-i8006072004.html"
+        },
+        {
+          "rank": 9,
+          "id": "lzd_serum_044",
+          "skor": 5.3078,
+          "judul": "Glycore 8 Cream 10 Gr / Glycolic Acid 8% / Krim Flek Hitam / Bekas Jerawat",
+          "url": "https://www.lazada.co.id/products/pdp-i7994996163.html"
+        },
+        {
+          "rank": 10,
+          "id": "lzd_moisturizer_017",
+          "skor": 5.2867,
+          "judul": "Skincare Penghalus Kulit Wajah Krim Pelembab Wajah Anti Kulit Kering Moisturizer Wajah Untuk Kulit Berminyak dan Kusam Cream Wajah Whitening Cream Meratakan Tekstur Kulit Wajah Akibat Jerawat Kelly Pearl Cream 5g dan 15gr BPOM Ori Krim Siang Malam Glowing",
+          "url": "https://www.lazada.co.id/products/pdp-i6557846297.html"
+        }
+      ]
+    }
+  ],
+  "rocchio": {
+    "query": "tas ransel tahan air",
+    "param": {
+      "alpha": 1.0,
+      "beta": 0.75,
+      "gamma": 0.15,
+      "n_expansi": 10,
+      "config": "bm25"
+    },
+    "relevan": [
+      "lzd_tas_001",
+      "lzd_tas_002",
+      "lzd_tas_004",
+      "lzd_tas_006",
+      "lzd_tas_035",
+      "lzd_tas_032"
+    ],
+    "tidak_relevan": [
+      "lzd_tas_039",
+      "lzd_tas_014"
+    ],
+    "bobot_q0": {
+      "tas": 0.43782392890438143,
+      "ransel": 0.5970197189249353,
+      "tahan": 0.338888494573849,
+      "air": 0.5805447878837539
+    },
+    "bobot_qm": {
+      "tas": 0.5368562873113039,
+      "ransel": 0.6663499146478141,
+      "tahan": 0.38557224746295077,
+      "air": 0.6577571368662802,
+      "polo": 0.06501810346222472,
+      "giat": 0.059622798448159944,
+      "nilon": 0.057399157107551974,
+      "desain": 0.05659233885778158,
+      "dewasa": 0.053984880016782054,
+      "metal": 0.053376143265269904,
+      "usia": 0.0525165170803407,
+      "praktikal": 0.04702178421084915,
+      "stailis": 0.04702178421084915,
+      "anyam": 0.045606053936169795
+    },
+    "top10_sebelum": [
+      {
+        "rank": 1,
+        "id": "lzd_tas_002",
+        "skor": 12.3801,
+        "judul": "( FREE 3 HADIAH ) Promo Tas Ransel Polo Milano 88372 Tas Ransel Polo Dewasa Terbaru 2025 Tas Polo Warna Hitam (TPH) Tas Kerja Tas Traveling Tas Jumbo Tas Anti Air Bonus RainCover",
+        "url": "https://www.lazada.co.id/products/pdp-i18821246498.html"
+      },
+      {
+        "rank": 2,
+        "id": "lzd_tas_001",
+        "skor": 12.3563,
+        "judul": "FREE GIFT l Tas Ransel Kalibre Backpack",
+        "url": "https://www.lazada.co.id/products/pdp-i8830810219.html"
+      },
+      {
+        "rank": 3,
+        "id": "lzd_tas_004",
+        "skor": 12.2032,
+        "judul": "(FREE 3 HADIAH) Promo Tas Ransel Polo Milano 88372 Tas Ransel Polo Dewasa Terbaru 2025 Tas Polo Warna Hitam (TPH) Tas Kerja Tas Traveling Tas Jumbo Anti Air Tas Ransel Sekolah Bonus RainCover",
+        "url": "https://www.lazada.co.id/products/pdp-i8794018649.html"
+      },
+      {
+        "rank": 4,
+        "id": "lzd_tas_032",
+        "skor": 11.7262,
+        "judul": "PURAAMA -Tas Serut Gendong Anti Air Pria Wanita Motif Metal",
+        "url": "https://www.lazada.co.id/products/pdp-i7293700761.html"
+      },
+      {
+        "rank": 5,
+        "id": "lzd_tas_006",
+        "skor": 11.4594,
+        "judul": "WEIXIER B709 Tas Punggung Pria Ransel Laptop Backpack Anti Air WX-OS",
+        "url": "https://www.lazada.co.id/products/pdp-i8688550934.html"
+      },
+      {
+        "rank": 6,
+        "id": "lzd_tas_039",
+        "skor": 11.4243,
+        "judul": "Tas Selempang Pria Slingbag Pria Trendy Tahan Air Tas Pundak Terbaru",
+        "url": "https://www.lazada.co.id/products/pdp-i6918396643.html"
+      },
+      {
+        "rank": 7,
+        "id": "lzd_tas_026",
+        "skor": 11.3538,
+        "judul": "Tas Ransel Kapasitas Besar Ransel Laptop Pria Tas Sekolah Pria Remaja SD SMP SMA Tas Ransel Unisex",
+        "url": "https://www.lazada.co.id/products/pdp-i7320802947.html"
+      },
+      {
+        "rank": 8,
+        "id": "lzd_tas_035",
+        "skor": 11.1708,
+        "judul": "Tas serut Multifungsi terbaru bahan taslan waterproof/ransel anak anak dan dewasa",
+        "url": "https://www.lazada.co.id/products/pdp-i8234460076.html"
+      },
+      {
+        "rank": 9,
+        "id": "lzd_tas_018",
+        "skor": 10.6889,
+        "judul": "TAS RANSELBOMBER PRIA BACKPACK TERMURAH RANSEL SEKOLAH PRIA ANAK REMAJA DEWASA TAS RANSEL PRIA TERBARU TAS PUNGGUNG FASHION KANVAS",
+        "url": "https://www.lazada.co.id/products/pdp-i1153582965.html"
+      },
+      {
+        "rank": 10,
+        "id": "lzd_tas_014",
+        "skor": 10.2426,
+        "judul": "TAS RANSEL PRIA KANVAS TEBAL TERBARU 2024 BACPACK PRIA KEKINIAN TAS RANSEL PUNGGUNG KAPASITAS BESAR TAS RANSEL SEKOLAH TAS ANAK FASHION IMPORT (BISA BAYAR DI TEMPAT / COD )",
+        "url": "https://www.lazada.co.id/products/pdp-i7490540714.html"
+      }
+    ],
+    "top10_sesudah": [
+      {
+        "rank": 1,
+        "id": "lzd_tas_001",
+        "skor": 8.1899,
+        "judul": "FREE GIFT l Tas Ransel Kalibre Backpack",
+        "url": "https://www.lazada.co.id/products/pdp-i8830810219.html"
+      },
+      {
+        "rank": 2,
+        "id": "lzd_tas_002",
+        "skor": 7.8539,
+        "judul": "( FREE 3 HADIAH ) Promo Tas Ransel Polo Milano 88372 Tas Ransel Polo Dewasa Terbaru 2025 Tas Polo Warna Hitam (TPH) Tas Kerja Tas Traveling Tas Jumbo Tas Anti Air Bonus RainCover",
+        "url": "https://www.lazada.co.id/products/pdp-i18821246498.html"
+      },
+      {
+        "rank": 3,
+        "id": "lzd_tas_004",
+        "skor": 7.771,
+        "judul": "(FREE 3 HADIAH) Promo Tas Ransel Polo Milano 88372 Tas Ransel Polo Dewasa Terbaru 2025 Tas Polo Warna Hitam (TPH) Tas Kerja Tas Traveling Tas Jumbo Anti Air Tas Ransel Sekolah Bonus RainCover",
+        "url": "https://www.lazada.co.id/products/pdp-i8794018649.html"
+      },
+      {
+        "rank": 4,
+        "id": "lzd_tas_006",
+        "skor": 7.5747,
+        "judul": "WEIXIER B709 Tas Punggung Pria Ransel Laptop Backpack Anti Air WX-OS",
+        "url": "https://www.lazada.co.id/products/pdp-i8688550934.html"
+      },
+      {
+        "rank": 5,
+        "id": "lzd_tas_035",
+        "skor": 7.3982,
+        "judul": "Tas serut Multifungsi terbaru bahan taslan waterproof/ransel anak anak dan dewasa",
+        "url": "https://www.lazada.co.id/products/pdp-i8234460076.html"
+      },
+      {
+        "rank": 6,
+        "id": "lzd_tas_032",
+        "skor": 7.2929,
+        "judul": "PURAAMA -Tas Serut Gendong Anti Air Pria Wanita Motif Metal",
+        "url": "https://www.lazada.co.id/products/pdp-i7293700761.html"
+      },
+      {
+        "rank": 7,
+        "id": "lzd_tas_026",
+        "skor": 6.6304,
+        "judul": "Tas Ransel Kapasitas Besar Ransel Laptop Pria Tas Sekolah Pria Remaja SD SMP SMA Tas Ransel Unisex",
+        "url": "https://www.lazada.co.id/products/pdp-i7320802947.html"
+      },
+      {
+        "rank": 8,
+        "id": "lzd_tas_039",
+        "skor": 6.3092,
+        "judul": "Tas Selempang Pria Slingbag Pria Trendy Tahan Air Tas Pundak Terbaru",
+        "url": "https://www.lazada.co.id/products/pdp-i6918396643.html"
+      },
+      {
+        "rank": 9,
+        "id": "lzd_tas_018",
+        "skor": 6.2027,
+        "judul": "TAS RANSELBOMBER PRIA BACKPACK TERMURAH RANSEL SEKOLAH PRIA ANAK REMAJA DEWASA TAS RANSEL PRIA TERBARU TAS PUNGGUNG FASHION KANVAS",
+        "url": "https://www.lazada.co.id/products/pdp-i1153582965.html"
+      },
+      {
+        "rank": 10,
+        "id": "lzd_tas_045",
+        "skor": 5.823,
+        "judul": "Tas Ransel Break Everythings Tas Sekolah Tas Ransel Terbaru Model Trendy - Ransel Pria Dan Wanita Unisex Kanvas Kapasitas Besar",
+        "url": "https://www.lazada.co.id/products/pdp-i8654366207.html"
+      }
+    ]
+  }
+}
