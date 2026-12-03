@@ -2,13 +2,15 @@
 
 ## Anggota Kelompok
 
+LINK GITHUB : https://github.com/firaamdhni/UAS_PraktikumPI
+
 | Nama | 
 |---|
 | Syifa Salsabila |
 | Fira Ramadhani | 
 | Naila Hafizha | 
 | Annisa Haura Dhiya | 
-
+    
 ## Korpus
 
 - Sumber: halaman produk Lazada Indonesia (`www.lazada.co.id`)
