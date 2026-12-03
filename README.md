@@ -1,8 +1,13 @@
 # UAS_PraktikumPI
+# Search Engine Review Produk E-commerce
 
-## Anggota Kelompok
+UAS Praktikum Penelusuran Informasi, kategori **8. Review Produk E-commerce**.
+
+Mesin pencari produk berdasarkan halaman ulasan, memakai custom preprocessing Bahasa Indonesia dan Elasticsearch (berbasis Apache Lucene). Dua model retrieval, **BM25** dan **LM Dirichlet**, dibandingkan dengan baseline **BM25 + StandardAnalyzer**. Tersedia juga query expansion dengan kamus sinonim dan relevance feedback Rocchio.
 
 LINK GITHUB : https://github.com/firaamdhni/UAS_PraktikumPI
+
+## Anggota Kelompok
 
 | Nama | 
 |---|
@@ -10,7 +15,7 @@ LINK GITHUB : https://github.com/firaamdhni/UAS_PraktikumPI
 | Fira Ramadhani | 
 | Naila Hafizha | 
 | Annisa Haura Dhiya | 
-    
+
 ## Korpus
 
 - Sumber: halaman produk Lazada Indonesia (`www.lazada.co.id`)
@@ -32,10 +37,6 @@ LINK GITHUB : https://github.com/firaamdhni/UAS_PraktikumPI
 | Serum wajah | 50 |
 | Sweater wanita Korean style | 15 |
 
-**Cara crawling:** [ISI: tool, langkah, dan nama file crawler]
-
-**Pemeriksaan duplikat (>95%):** [ISI: metode, hasil, dan lokasi file bukti]
-
 ## Arsitektur
 
 ```
@@ -48,28 +49,11 @@ Crawling → korpus mentah → custom preprocessing → korpus bersih
 query → preprocessing yang sama → pencarian → (query expansion / Rocchio) → hasil
 ```
 
-## Struktur Folder
-
-```
-.
-├── README.md
-├── requirements.txt
-├── Indexing_Retrieval_QueryExpansion_Rocchio_Eval.ipynb   # indexing, retrieval, QE, Rocchio, evaluasi
-├── preprocessing/                                         # custom analyzer
-│   ├── __init__.py
-│   ├── custom_analyzer.py
-│   ├── slang_dict.py
-│   ├── stopwords_domain.py
-│   └── lucene_analyzer_adapter.py
-├── hasil_review_preprocessed.json                         # korpus bersih
-├── penilaian_terisi.csv                                   # relevance judgment manual
-└── [ISI: korpus mentah, crawler, bukti duplikat, antarmuka, hasil evaluasi]
-```
 
 ## Dependencies
 
 - Python 3
-- Elasticsearch **8.19.9** (diunduh otomatis oleh notebook)
+- Elasticsearch **8.19.9** (diunduh otomatis oleh notebook, atau dipasang manual untuk menjalankan antarmuka secara lokal)
 - Library Python di `requirements.txt`:
 
 ```
@@ -77,6 +61,8 @@ requests
 pandas
 PySastrawi==1.2.1
 matplotlib
+starlette
+uvicorn
 ```
 
 > Pakai paket **`PySastrawi`**, bukan paket `Sastrawi`. Keduanya diimpor dengan nama `Sastrawi`, tetapi hasil preprocessing dengan paket `Sastrawi` tidak sama dengan korpus bersih. Bila telanjur terpasang: `pip uninstall -y Sastrawi PySastrawi`, lalu `pip install PySastrawi==1.2.1`.
@@ -85,7 +71,7 @@ matplotlib
 
 Elasticsearch tidak perlu dipasang manual dan tidak memerlukan Docker. Sel awal notebook mengunduhnya (ratusan MB), mengatur mode satu node tanpa password, lalu menjalankannya di `http://localhost:9200`.
 
-### Google Colab
+### Google Colab 
 
 1. Buka notebook di Google Colab.
 2. Kompres folder `preprocessing` menjadi `preprocessing.zip`.
@@ -104,22 +90,77 @@ Bila Elasticsearch gagal menyala, lihat file `es.log`. Indeks dibuat ulang setia
 
 ## Menjalankan Search Engine
 
-### Antarmuka
+Antarmuka berupa aplikasi web (Starlette + Uvicorn) yang memakai `search_engine.py`. Node.js tidak diperlukan.
 
-[ISI: framework, perintah menjalankan, dan tangkapan layar]
+### 1. Siapkan folder proyek
+Semua file berikut harus berada dalam satu folder:
 
-### Lewat notebook
-
-Setelah semua sel dijalankan:
-
-```python
-terms, hits = search("tas ransel tahan air", "bm25", k=10)   # "bm25", "lmd", atau "baseline"
-pd.DataFrame(hits, columns=["rank", "skor", "id", "judul", "url"])
-
-# dengan query expansion
-bobot = ekspansi_query("rok kasual")[1]
-total, hits = cari_berbobot(bobot, "bm25", k=10)             # "bm25" atau "lmd"
 ```
+app.py, search_engine.py, requirements.txt
+hasil_review_preprocessed.json
+preprocessing/            (berisi __init__.py, custom_analyzer.py, slang_dict.py, stopwords_domain.py, lucene_analyzer_adapter.py)
+static/                   (berisi index.html, lab.html, app.js, lab.js, styles.css, lab.css)
+qrels.csv, evaluasi_per_query.csv, evaluasi_ringkasan.csv, evaluasi_perbandingan.png   (untuk halaman Evaluasi)
+```
+
+### 2. Pasang library
+```
+python -m venv .venv
+.venv\Scripts\activate          # Windows; Linux/Mac: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 3. Nyalakan Elasticsearch 8.19.9
+Indeks tersimpan di dalam Elasticsearch, bukan di file proyek.
+
+1. Unduh dan ekstrak Elasticsearch **8.19.9** dari https://www.elastic.co/downloads/elasticsearch. Docker tidak diperlukan.
+2. Tambahkan dua baris ini di `config/elasticsearch.yml` (kode memanggil Elasticsearch tanpa password):
+   ```
+   xpack.security.enabled: false
+   discovery.type: single-node
+   ```
+3. Jalankan `bin\elasticsearch.bat` (Windows) atau `bin/elasticsearch` (Linux/Mac). Buka `http://localhost:9200`; harus muncul JSON versi 8.19.9.
+4. Buat indeks sekali saja:
+   ```python
+   python -c "from search_engine import SearchEngine; print(SearchEngine().index_to_elasticsearch())"
+   ```
+   Cek `http://localhost:9200/_cat/indices?v`: harus ada `review_custom` dan `review_standard`, masing-masing 515 dokumen.
+
+Bila Elasticsearch tidak menyala atau indeks belum dibuat, aplikasi otomatis memakai mesin Python bawaan dengan rumus yang sama. Angkanya bisa sedikit berbeda dari notebook.
+
+### 4. Jalankan aplikasi
+```
+python app.py
+```
+Browser terbuka otomatis di **http://127.0.0.1:8000**. Opsi: `--port 8080` untuk mengganti port, `--no-browser` agar browser tidak terbuka. Hentikan dengan `Ctrl+C`.
+
+Untuk demo, pastikan pil di kanan atas halaman pencarian bertuliskan **Backend: Elasticsearch**.
+
+### Halaman dan fitur
+
+| Halaman | Isi |
+|---|---|
+| `/` (juga `/lab`), tab **Pencarian** | Input query, pilihan metode (BM25, LM Dirichlet, Baseline, Bandingkan 3 model), tombol Cari, skor, judul, potongan ulasan, tautan sumber, highlight kata, perluasan dengan sinonim, filter kategori, jumlah hasil, riwayat pencarian, contoh query, relevance feedback Rocchio |
+| `/` (tab **Evaluasi**) | Grafik dan tabel perbandingan (P@10, Recall@10, F1@10, MAP), serta evaluasi ulang langsung |
+| `/katalog` | Katalog produk bergaya toko online tanpa skor, dengan pengurutan harga dan diskon |
+
+### Contoh pemakaian dari Python
+```python
+from search_engine import SearchEngine
+
+mesin = SearchEngine()
+hasil = mesin.search("tas ransel tahan air", config="bm25", k=5)   # "bm25", "lmd", atau "baseline"
+print(hasil["backend_used"])                                       # "elasticsearch" atau "python"
+for h in hasil["hits"]:
+    print(h["rank"], h["skor"], h["id"], h["judul"][:60])
+```
+
+### Jika bermasalah
+- `ModuleNotFoundError`: library belum terpasang, atau interpreter yang aktif bukan `.venv`.
+- `FileNotFoundError: Dataset tidak ditemukan`: `hasil_review_preprocessed.json` tidak berada di folder yang sama dengan `app.py`.
+- `ImportError` pada `preprocessing`: pastikan `preprocessing/__init__.py` ada langsung di dalam folder `preprocessing`.
+- Halaman terbuka, tetapi pil bertuliskan backend Python: Elasticsearch belum menyala atau indeks belum dibuat (langkah 3).
+- Port 8000 terpakai: jalankan `python app.py --port 8080`.
 
 ## Custom Preprocessing
 
@@ -207,7 +248,6 @@ Pada query `tas ransel tahan air`, rata-rata peringkat dokumen yang dinilai rele
 
 Query uji: tas ransel tahan air; tas selempang pria; jaket wanita bahannya tebal; sepatu yang nyaman dipakai; kemeja wanita bahan adem; rok plisket; topi baseball pria; sweater wanita rajut; pembersih wajah untuk kulit berjerawat; pelembab untuk kulit kering; serum yang mencerahkan kulit; skincare untuk memudarkan bekas jerawat.
 
-<!-- Bila penilaian diperbaiki, jalankan ulang bagian E lalu perbarui tabel dan kalimat di bawah. -->
 
 | Konfigurasi | P@10 | Recall@10 | F1@10 | MAP |
 |---|---|---|---|---|
@@ -216,12 +256,3 @@ Query uji: tas ransel tahan air; tas selempang pria; jaket wanita bahannya tebal
 | Baseline BM25 | 0,8000 | 0,5532 | 0,6193 | 0,7701 |
 
 BM25 dengan custom preprocessing memperoleh nilai rata-rata tertinggi pada keempat metrik. Selisihnya kecil (MAP 0,035 di atas baseline dan 0,043 di atas LM Dirichlet) dan tidak berlaku pada semua query.
-
-## Keterbatasan
-
-- Negasi hilang: `gak` dinormalisasi menjadi `tidak`, lalu dibuang sebagai stopword.
-- Kata `pengiriman` dan `seller` terbuang oleh stopword, sehingga tidak bisa dicari di indeks custom.
-- Kamus sinonim disusun manual dan hanya mencakup 23 pasangan; term hasil Rocchio dapat menyebabkan query drift.
-- Recall dihitung terhadap dokumen relevan di dalam pool, dan MAP dihitung sampai peringkat 20.
-- Setiap query dinilai satu orang, sehingga kesepakatan antarpenilai tidak diukur.
-- Hanya 12 query pada korpus kecil; uji signifikansi tidak dilakukan.
